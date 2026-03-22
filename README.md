@@ -22,6 +22,7 @@ prompt-analyzer/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
 
 ### Learning Outcome
 
