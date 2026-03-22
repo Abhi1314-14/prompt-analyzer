@@ -22,3 +22,7 @@ prompt-analyzer/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+
+### Learning Outcome
+
+This project demonstrates how a simple Python utility can support better AI prompt writing.
